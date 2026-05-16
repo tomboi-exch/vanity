@@ -55,7 +55,8 @@ COPY --from=build /src/mkp224o/mkp224o /usr/local/bin/mkp224o
 COPY app ./app
 COPY entrypoint.sh /entrypoint.sh
 
-RUN chmod +x /entrypoint.sh /usr/local/bin/mkp224o
+RUN sed -i 's/\r$//' /entrypoint.sh \
+    && chmod +x /entrypoint.sh /usr/local/bin/mkp224o
 
 VOLUME ["/workspace"]
 
