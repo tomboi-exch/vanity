@@ -89,6 +89,9 @@ def process_one(job: dict[str, Any], job_id: str, result_file: Path) -> dict[str
         record["finished_at"] = utc_now()
         append_result(result_file, record)
         console.log(f"{record['status'].upper()} {job_id} {record.get('task')}")
+        if record["status"] == "error":
+            error = record.get("error", {})
+            console.log(f"ERROR DETAIL {error.get('type')}: {error.get('message')}")
 
     return record
 
