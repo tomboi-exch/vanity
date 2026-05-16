@@ -1,0 +1,1 @@
+"""RunPod vanity onion worker."""

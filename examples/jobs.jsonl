@@ -1,0 +1,3 @@
+{"id":"estimate-dread222","task":"vanity_estimate","prefix":"dread222","keys_per_second":50000000}
+{"id":"dread222-once","task":"vanity_onion","prefix":"dread222","count":1,"threads":"auto","out_dir":"/workspace/out"}
+{"id":"brand-batch","task":"vanity_onion","prefixes":["dread222","dread333","vault777"],"count":1,"threads":"auto","out_dir":"/workspace/out"}
