@@ -81,7 +81,7 @@ workspace/results/results.jsonl
 After GitHub Actions publishes the image, use:
 
 ```text
-Container image: ghcr.io/tomboi-exch/runpod-vanity-onion-template:cpu
+Container image: ghcr.io/tomboi-exch/vanity:cpu
 Compute type: CPU
 Container disk: 5-10 GB
 Volume mount path: /workspace
@@ -154,6 +154,6 @@ trusted local generation strategy instead of cloud generation.
 The GitHub workflow publishes:
 
 ```text
-ghcr.io/tomboi-exch/runpod-vanity-onion-template:cpu
-ghcr.io/tomboi-exch/runpod-vanity-onion-template:sha-<commit>
+ghcr.io/tomboi-exch/vanity:cpu
+ghcr.io/tomboi-exch/vanity:sha-<commit>
 ```

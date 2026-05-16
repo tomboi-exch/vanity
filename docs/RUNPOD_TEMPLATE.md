@@ -5,10 +5,10 @@ Use the RunPod **Create new template** form with these values.
 ## General
 
 ```text
-Name: runpod-vanity-onion-template
+Name: vanity
 Type: Pod
 Compute type: CPU
-Container image: ghcr.io/tomboi-exch/runpod-vanity-onion-template:cpu
+Container image: ghcr.io/tomboi-exch/vanity:cpu
 Container disk: 5-10 GB
 ```
 
